@@ -1,0 +1,52 @@
+---
+import { Icon } from 'astro-icon/components';
+import SectionTitle from './SectionTitle.astro';
+import { achievements, lockedAchievement } from '../data/resume';
+
+const icons: Record<string, string> = {
+  bug: 'lucide:bug',
+  trophy: 'lucide:trophy',
+  gamepad: 'lucide:gamepad-2',
+  users: 'lucide:users',
+  zap: 'lucide:zap',
+  rocket: 'lucide:rocket',
+};
+---
+
+<section id="achievements" class="py-20 md:py-28 relative">
+  <div class="container mx-auto px-4 sm:px-6">
+    <SectionTitle stage="05" title="Achievements" accent="Unlocked" subtitle={`${achievements.length} unlocked · 1 locked`} />
+
+    <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+      {
+        achievements.map((a, i) => (
+          <div class={`game-panel p-5 sm:p-6 flex gap-4 reveal rarity-${a.rarity}`} style={`--d:${(i % 3) * 0.08}s`}>
+            <div
+              class="h-14 w-14 shrink-0 flex items-center justify-center border-2"
+              style="color:hsl(var(--rar));border-color:hsl(var(--rar));background:hsl(var(--rar)/.12);box-shadow:0 0 18px hsl(var(--rar)/.35)"
+            >
+              <Icon name={icons[a.icon] ?? 'lucide:trophy'} class="w-[26px] h-[26px]" />
+            </div>
+            <div class="space-y-2 min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 class="font-bold text-lg leading-tight">{a.title}</h3>
+                <span class="rarity-chip">{a.rarity}</span>
+              </div>
+              <p class="text-sm text-muted-foreground leading-relaxed">{a.text}</p>
+            </div>
+          </div>
+        ))
+      }
+
+      <div class="game-panel p-5 sm:p-6 flex gap-4 opacity-70 border-dashed reveal">
+        <div class="h-14 w-14 shrink-0 flex items-center justify-center border-2 border-border text-muted-foreground bg-muted/40">
+          <Icon name="lucide:lock" class="w-6 h-6" />
+        </div>
+        <div class="space-y-2">
+          <h3 class="font-bold text-lg leading-tight text-muted-foreground">{lockedAchievement.title}</h3>
+          <p class="text-sm text-muted-foreground leading-relaxed">{lockedAchievement.text}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

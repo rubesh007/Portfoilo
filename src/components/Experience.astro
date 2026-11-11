@@ -1,0 +1,79 @@
+---
+import { Icon } from 'astro-icon/components';
+import SectionTitle from './SectionTitle.astro';
+import { quests } from '../data/resume';
+---
+
+<!-- "Quest Log" — each job is a quest with status and loot. -->
+<section id="experience" class="py-20 md:py-28 relative">
+  <div class="container mx-auto px-4 sm:px-6">
+    <SectionTitle stage="03" title="Quest" accent="Log" subtitle="Where I've levelled up — newest quest first." />
+
+    <div class="relative max-w-4xl mx-auto">
+      <div class="hidden md:block absolute left-5 top-0 bottom-0 w-[3px] bg-gradient-to-b from-xp via-primary to-border"></div>
+
+      <div class="space-y-10">
+        {
+          quests.map((q, i) => {
+            const active = q.status === 'ACTIVE';
+            return (
+              <div class="relative md:pl-16 reveal" style={`--d:${i * 0.1}s`}>
+                <div
+                  class:list={[
+                    'hidden md:flex absolute left-0 top-5 h-10 w-10 items-center justify-center border-2 bg-background z-10',
+                    active ? 'border-xp text-xp shadow-[0_0_18px_hsl(var(--xp)/0.6)]' : 'border-primary/60 text-primary',
+                  ]}
+                >
+                  <Icon name={active ? 'lucide:swords' : 'lucide:circle-check'} class="w-[18px] h-[18px]" />
+                </div>
+
+                <div class:list={['game-panel p-5 sm:p-7', { '!border-xp/70 [&::before]:!border-xp [&::after]:!border-xp': active }]}>
+                  <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+                    <div>
+                      <span
+                        class:list={[
+                          'font-pixel text-[8px] px-2 py-1 border',
+                          active ? 'text-xp border-xp bg-xp/10' : 'text-primary border-primary/60 bg-primary/10',
+                        ]}
+                      >
+                        {active ? '▶ QUEST ACTIVE' : '✓ QUEST COMPLETE'}
+                      </span>
+                      <h3 class="text-xl sm:text-2xl font-bold mt-3 leading-snug">{q.role}</h3>
+                      <div class="text-primary font-semibold">{q.company}</div>
+                    </div>
+                    <div class="font-mono text-xs text-muted-foreground space-y-1 sm:text-right">
+                      <div class="flex items-center gap-2 sm:justify-end">
+                        <Icon name="lucide:calendar" class="w-3.5 h-3.5" /> {q.date}
+                      </div>
+                      <div class="flex items-center gap-2 sm:justify-end">
+                        <Icon name="lucide:map-pin" class="w-3.5 h-3.5" /> {q.place}
+                      </div>
+                    </div>
+                  </div>
+
+                  <p class="text-foreground/80 italic mb-4">{q.blurb}</p>
+
+                  <ul class="space-y-2.5 mb-5">
+                    {q.bullets.map((b) => (
+                      <li class="flex gap-3 text-sm sm:text-[15px] text-muted-foreground leading-relaxed">
+                        <span class="text-secondary font-pixel text-[9px] mt-1.5">▸</span>
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div class="flex flex-wrap items-center gap-2 pt-4 border-t-2 border-dashed border-border">
+                    <span class="font-pixel text-[8px] text-gold uppercase mr-1">Loot:</span>
+                    {q.loot.map((l) => (
+                      <span class="font-mono text-xs px-2.5 py-1 border border-gold/60 text-gold bg-gold/10">{l}</span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</section>

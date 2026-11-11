@@ -1,0 +1,22 @@
+---
+const lines = [
+  '> BOOTING RUBESH_OS v2.4 ...',
+  '> LOADING SKILLS ........... OK',
+  '> SYNCING QUEST LOG ........ OK',
+  '> PLAYER ONE READY',
+];
+---
+
+<!-- Arcade boot intro. Shown once per session, only when JS is available. Click / any key skips. -->
+<div id="boot" class="fixed inset-0 z-[100] bg-background items-center justify-center p-6 cursor-pointer" role="presentation">
+  <div class="w-full max-w-md space-y-6">
+    <div class="font-pixel text-primary text-lg sm:text-2xl text-glow-cyan text-center">
+      RUBESH<span class="text-secondary">.</span>EXE
+    </div>
+    <div class="font-mono text-xs sm:text-sm space-y-2 text-xp min-h-[110px]" data-boot-lines>
+      {lines.map((l) => <div class="hidden">{l}</div>)}
+    </div>
+    <div class="xp-track"><div class="xp-fill boot-fill"></div></div>
+    <div class="font-pixel text-[9px] text-muted-foreground text-center blink">CLICK OR PRESS ANY KEY TO SKIP</div>
+  </div>
+</div>

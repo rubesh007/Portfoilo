@@ -1,0 +1,68 @@
+---
+import { Icon } from 'astro-icon/components';
+import { profile } from '../data/resume';
+
+const navLinks = [
+  { name: 'Profile', href: '#about' },
+  { name: 'Skills', href: '#skills' },
+  { name: 'Quest Log', href: '#experience' },
+  { name: 'Projects', href: '#projects' },
+  { name: 'Trophies', href: '#achievements' },
+  { name: 'Contact', href: '#contact' },
+];
+---
+
+<header id="site-header" class="fixed top-0 w-full z-50 transition-colors duration-300 bg-transparent">
+  <div class="container mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="#top" class="font-pixel text-[11px] sm:text-sm text-primary text-glow-cyan whitespace-nowrap">
+      {profile.handle}<span class="text-secondary blink">_</span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-6" aria-label="Primary">
+      {
+        navLinks.map((l, i) => (
+          <a href={l.href} class="nav-link font-pixel text-[9px] uppercase text-muted-foreground hover:text-primary transition-colors">
+            <span class="text-secondary mr-1">0{i + 1}</span>
+            {l.name}
+            <span class="bar" />
+          </a>
+        ))
+      }
+    </nav>
+
+    <div class="hidden sm:flex items-center gap-3">
+      <div class="font-pixel text-[9px] text-xp whitespace-nowrap">LV {profile.yearsExperience.toFixed(1)}</div>
+      <a href={profile.resume} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-primary !py-2 !px-3 !text-[9px]">Resume</a>
+    </div>
+
+    <button
+      id="menu-btn"
+      class="lg:hidden p-2 border-2 border-border hover:border-primary text-foreground"
+      aria-label="Toggle menu"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+    >
+      <Icon name="lucide:menu" class="w-5 h-5" data-icon="open" />
+      <Icon name="lucide:x" class="w-5 h-5 hidden" data-icon="close" />
+    </button>
+  </div>
+
+  <!-- scroll = XP -->
+  <div class="h-[3px] bg-border/40">
+    <div id="xp-scroll" class="h-full origin-left bg-gradient-to-r from-xp via-primary to-secondary" style="transform:scaleX(0)"></div>
+  </div>
+
+  <div id="mobile-menu" class="hidden lg:hidden absolute top-full left-0 w-full bg-background/95 backdrop-blur-xl border-b-2 border-border">
+    <div class="flex flex-col p-6 gap-5">
+      {
+        navLinks.map((l, i) => (
+          <a href={l.href} data-menu-link class="font-pixel text-xs uppercase hover:text-primary flex items-center gap-3">
+            <span class="text-secondary">0{i + 1}</span>
+            {l.name}
+          </a>
+        ))
+      }
+      <a href={profile.resume} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-primary w-fit">Download Resume</a>
+    </div>
+  </div>
+</header>

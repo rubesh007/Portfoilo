@@ -1,0 +1,56 @@
+---
+import SectionTitle from './SectionTitle.astro';
+import { skillGroups } from '../data/resume';
+
+// "Inventory" — skills grouped by slot. EQUIPPED = main stack from the resume.
+const equipped = skillGroups.flatMap((g) => g.items.filter((i) => i.core).map((i) => i.n));
+---
+
+<section id="skills" class="py-20 md:py-28 relative">
+  <div class="container mx-auto px-4 sm:px-6">
+    <SectionTitle
+      stage="02"
+      title="Skill"
+      accent="Inventory"
+      subtitle="The gear I ship with every day. Highlighted items are my main loadout."
+    />
+
+    <div class="game-panel p-5 sm:p-6 mb-8 !border-gold/60 [&::before]:!border-gold [&::after]:!border-gold reveal">
+      <div class="font-pixel text-[10px] text-gold uppercase mb-4">★ Equipped loadout</div>
+      <div class="flex flex-wrap gap-3">
+        {
+          equipped.map((n) => (
+            <span class="font-mono text-sm font-bold px-4 py-2 border-2 border-gold bg-gold/10 text-gold shadow-[0_0_14px_hsl(var(--gold)/0.25)]">{n}</span>
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+      {
+        skillGroups.map((g, gi) => (
+          <div class={`game-panel p-5 sm:p-6 reveal rarity-${g.tier}`} style={`--d:${(gi % 3) * 0.08}s`}>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h3 class="font-pixel text-[11px] uppercase leading-relaxed">{g.name}</h3>
+              <span class="rarity-chip">{g.tier}</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              {g.items.map((it) => (
+                <span
+                  class:list={[
+                    'font-mono text-xs px-2.5 py-1.5 border-2 cursor-default transition-all hover:-translate-y-0.5',
+                    it.core
+                      ? 'border-gold/80 text-gold bg-gold/10'
+                      : 'border-border bg-muted/40 text-foreground/90 hover:border-[hsl(var(--rar))] hover:text-[hsl(var(--rar))]',
+                  ]}
+                >
+                  {it.n}
+                </span>
+              ))}
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

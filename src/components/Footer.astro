@@ -1,0 +1,41 @@
+---
+import { Icon } from 'astro-icon/components';
+import { profile } from '../data/resume';
+
+const links = [
+  { icon: 'simple-icons:github', href: profile.github, label: 'GitHub' },
+  { icon: 'simple-icons:linkedin', href: profile.linkedin, label: 'LinkedIn' },
+  { icon: 'lucide:mail', href: `mailto:${profile.email}`, label: 'Email' },
+];
+---
+
+<footer class="relative border-t-2 border-border bg-background/80 backdrop-blur-sm">
+  <div class="container mx-auto px-4 sm:px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
+    <div class="text-center md:text-left space-y-2">
+      <div class="font-pixel text-xs text-primary text-glow-cyan">{profile.handle}<span class="text-secondary">.</span>EXE</div>
+      <p class="font-mono text-xs text-muted-foreground">
+        © {new Date().getFullYear()} {profile.name} · Built with Astro &amp; Tailwind
+      </p>
+      <p class="font-mono text-[11px] text-muted-foreground/70">Psst… try the Konami code: ↑ ↑ ↓ ↓ ← → ← → B A</p>
+    </div>
+
+    <div class="flex items-center gap-3">
+      {
+        links.map((l) => (
+          <a
+            href={l.href}
+            target={l.href.startsWith('http') ? '_blank' : undefined}
+            rel="noreferrer"
+            aria-label={l.label}
+            class="p-3 border-2 border-border text-muted-foreground hover:text-primary hover:border-primary hover:shadow-[0_0_14px_hsl(var(--primary)/0.4)] transition-all"
+          >
+            <Icon name={l.icon} class="w-[18px] h-[18px]" />
+          </a>
+        ))
+      }
+      <a href="#top" aria-label="Back to top" class="pixel-btn pixel-btn-ghost !py-3 !px-3">
+        <Icon name="lucide:arrow-up" class="w-4 h-4" />
+      </a>
+    </div>
+  </div>
+</footer>

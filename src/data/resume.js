@@ -1,0 +1,269 @@
+// Single source of truth for portfolio content — mirrors the latest resume.
+// Edit this file to update the site; components just render it.
+
+export const profile = {
+  name: "Rubesh Kumar S",
+  handle: "RUBESH",
+  title: "Full-Stack Engineer",
+  company: "NeoAistriq",
+  yearsExperience: 2.4,
+  location: "Vellore, Tamil Nadu, India",
+  email: "rubeshkumardev@gmail.com",
+  phone: "+91 63837 47961",
+  phoneHref: "tel:+916383747961",
+  linkedin: "https://www.linkedin.com/in/rubesh-kumar-s-674804384",
+  github: "https://github.com/rubesh007",
+  portfolio: "https://rubeshkumar-portfolio.vercel.app",
+  resume: "/Rubesh_Kumar_Resume.pdf",
+  summary:
+    "Full-stack engineer with 2.4 years of hands-on experience building web products with React, TypeScript, Node.js and PostgreSQL. Currently shipping LatticePro at NeoAistriq — an esports coaching and team-management platform — owning backend APIs, real-time features and the production launch.",
+  objective:
+    "To grow as a full-stack and AI engineer in a product-focused organization that values ownership — building reliable, user-friendly products that use LLM-based agents and automation to solve real problems.",
+  learning: "AI agents & agentic workflows",
+  roles: ["FULL-STACK ENGINEER", "BACKEND & API BUILDER", "REAL-TIME SYSTEMS DEV", "AI AGENTS APPRENTICE"],
+};
+
+export const heroStats = [
+  { value: 176, label: "PRs merged", sub: "largest contributor · 9 months" },
+  { value: 387, label: "Commits", sub: "LatticePro core team" },
+  { value: 19, label: "Jira tickets closed", sub: "all assigned · ~1 week", suffix: "/19" },
+  { value: 6, label: "RBAC user roles", sub: "access control shipped" },
+];
+
+export const characterSheet = [
+  { k: "CLASS", v: "Full-Stack Engineer" },
+  { k: "GUILD", v: "NeoAistriq" },
+  { k: "ACTIVE QUEST", v: "LatticePro (live)" },
+  { k: "BASE CAMP", v: "Vellore, Tamil Nadu" },
+  { k: "MAIN WEAPONS", v: "React · TypeScript · Node.js · PostgreSQL" },
+];
+
+export const education = [
+  {
+    title: "B.Tech — Information Technology",
+    place: "Kingston Engineering College, Tamil Nadu",
+    meta: "CGPA 7.9 · Class of 2023",
+  },
+  {
+    title: "MERN Full Stack — Grade “A”",
+    place: "SLA Institute, Chennai",
+    meta: "Aug 2025 · Cert. ID SLA2025815714",
+  },
+  {
+    title: "JavaScript Certification",
+    place: "United Latino Students Association",
+    meta: "Certified",
+  },
+];
+
+export const languages = ["English", "Tamil", "Telugu", "Kannada", "Hindi"];
+
+// `core` = the bold "main stack" from the resume (shown as EQUIPPED).
+export const skillGroups = [
+  {
+    id: "frontend",
+    name: "Front End",
+    tier: "EPIC",
+    items: [
+      { n: "React", core: true },
+      { n: "TypeScript", core: true },
+      { n: "JavaScript (ES6+)" },
+      { n: "Vite" },
+      { n: "HTML5" },
+      { n: "CSS3" },
+      { n: "Tailwind CSS" },
+      { n: "Bootstrap" },
+      { n: "TanStack Query" },
+      { n: "React Router" },
+      { n: "i18next" },
+    ],
+  },
+  {
+    id: "backend",
+    name: "Back End",
+    tier: "LEGENDARY",
+    items: [
+      { n: "Node.js", core: true },
+      { n: "Express", core: true },
+      { n: "Prisma ORM", core: true },
+      { n: "REST APIs" },
+      { n: "Zod" },
+      { n: "JWT" },
+      { n: "BullMQ" },
+      { n: "Socket.IO" },
+    ],
+  },
+  {
+    id: "db",
+    name: "Databases",
+    tier: "RARE",
+    items: [{ n: "PostgreSQL", core: true }, { n: "MongoDB" }, { n: "MySQL" }, { n: "Redis" }],
+  },
+  {
+    id: "cloud",
+    name: "Cloud & DevOps",
+    tier: "RARE",
+    items: [
+      { n: "Google Cloud Run" },
+      { n: "Cloud Storage" },
+      { n: "Docker" },
+      { n: "nginx" },
+      { n: "GitHub Actions" },
+      { n: "Cloudflare Workers" },
+      { n: "Vercel" },
+      { n: "Git / GitHub" },
+    ],
+  },
+  {
+    id: "testing",
+    name: "Testing",
+    tier: "UNCOMMON",
+    items: [{ n: "Playwright" }, { n: "Jest" }, { n: "Supertest" }, { n: "Vitest" }, { n: "ESLint" }],
+  },
+  {
+    id: "ai",
+    name: "AI & Data",
+    tier: "EPIC",
+    items: [{ n: "Gemini API" }, { n: "AI video analysis integration" }, { n: "OCR stat extraction" }],
+  },
+];
+
+export const quests = [
+  {
+    id: "neoaistriq",
+    status: "ACTIVE",
+    role: "Software Engineer",
+    company: "NeoAistriq",
+    date: "Feb 2026 — Present",
+    place: "Vellore, Tamil Nadu (Remote)",
+    blurb: "Core team of LatticePro, from the early days through the production launch.",
+    bullets: [
+      "Largest contributor of merged PRs on the team: 176 PRs and 387 commits in 9 months.",
+      "Built the invitations, organizations, teams, scheduling and notifications backend — then the coach dashboard, coach assessments, subscription plans and parent dashboard.",
+      "Led the QA and certification fix cycles before launch; took features from ticket to confirmed working on the live site.",
+    ],
+    loot: ["176 PRs", "387 commits", "19/19 tickets"],
+  },
+  {
+    id: "cognitive",
+    status: "COMPLETE",
+    role: "Full Stack Developer",
+    company: "Cognitive Mobile Technology Pvt. Ltd.",
+    date: "Aug 2025 — Feb 2026",
+    place: "Chennai (Hybrid)",
+    blurb: "Full-stack delivery across React.js and Node.js projects.",
+    bullets: [
+      "Contributed to full-stack projects using React.js, Node.js and modern frameworks with efficient server-side logic.",
+      "Implemented role-based authentication and RESTful API integration.",
+      "Deployed a Management App on Vercel with smooth CI/CD workflows.",
+    ],
+    loot: ["RBAC", "REST APIs", "Vercel CI/CD"],
+  },
+  {
+    id: "vizionsys",
+    status: "COMPLETE",
+    role: "Developer",
+    company: "Vizionsys",
+    date: "Jul 2024 — Jul 2025",
+    place: "Bengaluru, Karnataka",
+    blurb: "Front-end focused role — responsive UI and performance.",
+    bullets: [
+      "Delivered responsive UI components using React.js, Tailwind CSS and Bootstrap.",
+      "Optimized React components and cut load times by about 30%.",
+      "Implemented dark/light mode to improve accessibility.",
+    ],
+    loot: ["−30% load time", "Dark / light mode"],
+  },
+];
+
+export const featuredProject = {
+  title: "LatticePro",
+  tag: "FLAGSHIP · LIVE IN PRODUCTION",
+  role: "Software Engineer · NeoAistriq",
+  description:
+    "An esports coaching and team-management platform. I own large parts of the backend APIs, the real-time layer and the production launch — plus the coach, player and parent experiences on top.",
+  features: [
+    { t: "Role-based access control", d: "Organizations, invitations, teams, scheduling, notifications and subscription plans — secured across 6 user roles." },
+    { t: "Real-time live updates", d: "Socket.IO with Redis so dashboards refresh instantly without a page reload." },
+    { t: "Security hardening", d: "CSRF protection, Redis-backed rate limiting and JWT blacklisting." },
+    { t: "Game Skills", d: "OCR stat extraction from screenshot-based games, role-aware scoring and team PDF export." },
+    { t: "AI video analysis", d: "Integrated an AI video analysis service with identity-token auth, progress tracking and plan gating." },
+    { t: "Parental-consent flow", d: "Parent dashboard and country-aware rules for minor players." },
+    { t: "Design system & i18n", d: "Reusable UI component library with design tokens, fully translated with i18next, responsive on mobile and tablet." },
+    { t: "CI/CD & testing", d: "Google Cloud Run + GitHub Actions, production DB bootstrap, revived Playwright E2E suite plus Jest and Supertest API tests." },
+  ],
+  stack: ["React", "TypeScript", "Node.js", "Express", "Prisma", "PostgreSQL", "Redis", "Socket.IO", "BullMQ", "Cloud Run", "Playwright"],
+};
+
+export const sideProjects = [
+  {
+    title: "Management System",
+    role: "MERN Stack Developer",
+    description:
+      "Responsive ticket-management system with secure role-based access for ticket tracking and status updates, reusable UI elements for design consistency, and a Node.js / Express / MongoDB backend with JWT authentication. Deployed on Vercel.",
+    tags: ["React", "Node.js", "Express", "MongoDB", "JWT"],
+    image: "/images/management_system.png",
+    github: "https://github.com/rubesh007/ManageMent-System",
+  },
+  {
+    title: "Servo Desk",
+    role: "Front-End Developer · Vizionsys",
+    description:
+      "Service-management solution built with React, Tailwind CSS and Bootstrap: modular components with Hooks, RESTful API integration, role-based authentication, a custom dark/light mode toggle and accessibility-minded performance work.",
+    tags: ["React", "Tailwind CSS", "Bootstrap", "REST APIs"],
+    image: "/images/servodesk_ui.png",
+  },
+  {
+    title: "Cricket Bat Selector",
+    role: "Next.js Developer · Personal project",
+    description:
+      "Bat selection app with secure authentication, an interactive comparison tool and recommendation logic to guide buying choices. React Context for state management and a polished, responsive UI.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Context API"],
+    image: "/images/cricket_bat_app.png",
+    github: "https://github.com/rubesh007/BatSelector",
+  },
+];
+
+export const achievements = [
+  {
+    icon: "bug",
+    rarity: "LEGENDARY",
+    title: "Bug Slayer",
+    text: "Closed all 19 Jira tickets assigned to me (2 Highest, 5 High priority) in a roughly 1-week QA push — and fixed 31 more defects from internal QA reports.",
+  },
+  {
+    icon: "trophy",
+    rarity: "LEGENDARY",
+    title: "Top Contributor",
+    text: "Largest contributor of merged PRs on the LatticePro core team — 176 PRs in 9 months.",
+  },
+  {
+    icon: "gamepad",
+    rarity: "EPIC",
+    title: "India Gaming Show 2026",
+    text: "Represented NeoAistriq and Fractal KX at India Gaming Show 2026, presenting products to visitors and partners.",
+  },
+  {
+    icon: "users",
+    rarity: "EPIC",
+    title: "Party Leader",
+    text: "Led a 3-member team to deliver MERN applications on time.",
+  },
+  {
+    icon: "zap",
+    rarity: "RARE",
+    title: "Speed Run",
+    text: "Optimized React components and reduced load times by about 30%.",
+  },
+  {
+    icon: "rocket",
+    rarity: "RARE",
+    title: "Shipped It",
+    text: "Owned CI/CD on Google Cloud Run with GitHub Actions and took LatticePro from early days to production launch.",
+  },
+];
+
+export const lockedAchievement = {
+  title: "???  Agent Whisperer",
+  text: "Ship an LLM-based AI agent to production. Progress: learning AI agents and agentic workflows right now.",
+};

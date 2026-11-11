@@ -1,0 +1,71 @@
+---
+import { Icon } from 'astro-icon/components';
+import SectionTitle from './SectionTitle.astro';
+import { profile, education, languages } from '../data/resume';
+---
+
+<section id="about" class="py-20 md:py-28 relative">
+  <div class="container mx-auto px-4 sm:px-6">
+    <SectionTitle stage="01" title="Player" accent="Profile" />
+
+    <div class="grid lg:grid-cols-2 gap-8">
+      <!-- Bio + objective -->
+      <div class="space-y-6 reveal">
+        <div class="game-panel p-6 space-y-4">
+          <div class="section-label">// Lore</div>
+          <p class="text-base md:text-lg leading-relaxed text-foreground/90">
+            I'm a <span class="text-primary font-semibold">full-stack engineer</span>{' '}with{' '}<span class="text-xp font-semibold">2.4 years</span>{' '}of hands-on experience building web products with{' '}<span class="text-primary">React, TypeScript, Node.js and PostgreSQL</span>.
+          </p>
+          <p class="text-muted-foreground leading-relaxed">
+            At NeoAistriq I work on <span class="text-foreground font-medium">LatticePro</span>, an esports coaching and
+            team-management platform — building backend APIs, real-time features and the production launch. I like owning
+            things end to end: from the first ticket to "confirmed working on the live site."
+          </p>
+        </div>
+
+        <div class="game-panel p-6 space-y-3 !border-secondary/60 [&::before]:!border-secondary [&::after]:!border-secondary">
+          <div class="flex items-center gap-2 section-label !text-secondary">
+            <Icon name="lucide:target" class="w-3.5 h-3.5" /> Main Objective
+          </div>
+          <p class="text-muted-foreground leading-relaxed">{profile.objective}</p>
+        </div>
+      </div>
+
+      <!-- Education + languages -->
+      <div class="space-y-6 reveal" style="--d:.1s">
+        <div class="game-panel p-6 space-y-5">
+          <div class="flex items-center gap-2 section-label">
+            <Icon name="lucide:graduation-cap" class="w-3.5 h-3.5" /> Training Academy
+          </div>
+          <ul class="space-y-4">
+            {
+              education.map((e) => (
+                <li class="flex gap-3">
+                  <span class="mt-1.5 h-2.5 w-2.5 shrink-0 bg-xp shadow-[0_0_8px_hsl(var(--xp))]" />
+                  <div>
+                    <div class="font-semibold">{e.title}</div>
+                    <div class="text-sm text-muted-foreground">{e.place}</div>
+                    <div class="font-mono text-xs text-primary mt-0.5">{e.meta}</div>
+                  </div>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <div class="game-panel p-6 space-y-4">
+          <div class="flex items-center gap-2 section-label">
+            <Icon name="lucide:languages" class="w-3.5 h-3.5" /> Languages Unlocked
+          </div>
+          <div class="flex flex-wrap gap-2">
+            {
+              languages.map((l) => (
+                <span class="font-mono text-xs px-3 py-1.5 border-2 border-border bg-muted/40 hover:border-xp hover:text-xp transition-colors">{l}</span>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

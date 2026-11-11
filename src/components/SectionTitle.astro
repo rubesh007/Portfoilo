@@ -1,0 +1,20 @@
+---
+interface Props {
+  stage: string;
+  title: string;
+  accent: string;
+  subtitle?: string;
+}
+const { stage, title, accent, subtitle } = Astro.props;
+---
+
+<div class="mb-12 md:mb-16 space-y-4 reveal">
+  <div class="section-label">▶ STAGE {stage}</div>
+  <h2 class="font-pixel text-2xl sm:text-3xl md:text-4xl leading-snug break-words">
+    {title} <span class="text-primary text-glow-cyan">{accent}</span>
+  </h2>
+  <div class="flex items-center gap-1" aria-hidden="true">
+    {Array.from({ length: 10 }).map((_, i) => <span class="h-2 w-5 bg-primary" style={`opacity:${1 - i * 0.09}`} />)}
+  </div>
+  {subtitle && <p class="text-muted-foreground text-base md:text-lg max-w-2xl">{subtitle}</p>}
+</div>
