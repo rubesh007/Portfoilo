@@ -16,10 +16,10 @@ export const profile = {
   portfolio: "https://rubeshkumar-portfolio.vercel.app",
   resume: "/Rubesh_Kumar_Resume.pdf",
   summary:
-    "Full-stack engineer with 2.4 years of hands-on experience building web products with React, TypeScript, Node.js and PostgreSQL. Currently shipping LatticePro at NeoAistriq — an esports coaching and team-management platform — owning backend APIs, real-time features and the production launch.",
+    "Full-stack engineer with 2.4 years of hands-on experience building web products with React, TypeScript, Node.js and PostgreSQL, plus Angular 16 to 19 front-end experience. ElevenLabs ElevenAgents certified Partner Deployment Engineer. Currently shipping LatticePro at NeoAistriq — an esports coaching and team-management platform — owning backend APIs, real-time features and the production launch.",
   objective:
     "To grow as a full-stack and AI engineer in a product-focused organization that values ownership — building reliable, user-friendly products that use LLM-based agents and automation to solve real problems.",
-  learning: "AI agents & agentic workflows",
+  learning: "AI agents & Agentic AI",
   roles: ["FULL-STACK ENGINEER", "BACKEND & API BUILDER", "REAL-TIME SYSTEMS DEV", "AI AGENTS APPRENTICE"],
 };
 
@@ -39,6 +39,11 @@ export const characterSheet = [
 ];
 
 export const education = [
+  {
+    title: "ElevenAgents Certified Partner Deployment Engineer",
+    place: "ElevenLabs",
+    meta: "Nov 2026 · Production voice agent, reviewed by an ElevenLabs engineer",
+  },
   {
     title: "B.Tech — Information Technology",
     place: "Kingston Engineering College, Tamil Nadu",
@@ -76,6 +81,10 @@ export const skillGroups = [
       { n: "TanStack Query" },
       { n: "React Router" },
       { n: "i18next" },
+      { n: "Next.js" },
+      { n: "Context API" },
+      { n: "Angular 16–19" },
+      { n: "Angular Material" },
     ],
   },
   {
@@ -118,13 +127,21 @@ export const skillGroups = [
     id: "testing",
     name: "Testing",
     tier: "UNCOMMON",
-    items: [{ n: "Playwright" }, { n: "Jest" }, { n: "Supertest" }, { n: "Vitest" }, { n: "ESLint" }],
+    items: [{ n: "Playwright" }, { n: "Jest" }, { n: "Supertest" }, { n: "Vitest" }, { n: "ESLint" }, { n: "Postman" }],
   },
   {
     id: "ai",
     name: "AI & Data",
     tier: "EPIC",
-    items: [{ n: "Gemini API" }, { n: "AI video analysis integration" }, { n: "OCR stat extraction" }],
+    items: [
+      { n: "ElevenLabs ElevenAgents", core: true },
+      { n: "Gemini API" },
+      { n: "Claude Code" },
+      { n: "GitHub Copilot" },
+      { n: "Antigravity" },
+      { n: "AI video analysis integration" },
+      { n: "OCR stat extraction" },
+    ],
   },
 ];
 
@@ -151,20 +168,23 @@ export const quests = [
     company: "Cognitive Mobile Technology Pvt. Ltd.",
     date: "Aug 2025 — Feb 2026",
     place: "Chennai (Hybrid)",
-    blurb: "Full-stack delivery across React.js and Node.js projects.",
+    blurb: "Full-stack delivery across React.js, Angular and Node.js projects.",
     bullets: [
       "Contributed to full-stack projects using React.js, Node.js and modern frameworks with efficient server-side logic.",
       "Implemented role-based authentication and RESTful API integration.",
       "Deployed a Management App on Vercel with smooth CI/CD workflows.",
+      "Built responsive, production-ready UI screens for the Cybot product using Angular 16 to 19, TypeScript, SCSS and Angular Material.",
+      "Migrated the entire dashboard from Angular 16 to Angular 19 with no breaking changes, and fixed mobile responsiveness issues across all breakpoints.",
+      "Improved load times and rendering performance by optimizing change detection and reducing unnecessary DOM operations.",
     ],
-    loot: ["RBAC", "REST APIs", "Vercel CI/CD"],
+    loot: ["Angular 16→19", "RBAC", "REST APIs", "Vercel CI/CD"],
   },
   {
     id: "vizionsys",
     status: "COMPLETE",
     role: "Developer",
     company: "Vizionsys",
-    date: "Jul 2024 — Jul 2025",
+    date: "Jul 2023 — Jul 2024",
     place: "Bengaluru, Karnataka",
     blurb: "Front-end focused role — responsive UI and performance.",
     bullets: [
@@ -226,6 +246,12 @@ export const sideProjects = [
 
 export const achievements = [
   {
+    icon: "trophy",
+    rarity: "LEGENDARY",
+    title: "ElevenAgents Certified",
+    text: "Earned the ElevenLabs ElevenAgents Partner Deployment Engineer certification (Nov 2026) by building a NovaMart voice agent as a web widget, reviewed line by line by an ElevenLabs engineer. Gated address changes behind a verified Subagent with an attempt limit and lockout; 16 of 16 tests passed.",
+  },
+  {
     icon: "bug",
     rarity: "LEGENDARY",
     title: "Bug Slayer",
@@ -265,5 +291,5 @@ export const achievements = [
 
 export const lockedAchievement = {
   title: "???  Agent Whisperer",
-  text: "Ship an LLM-based AI agent to production. Progress: learning AI agents and agentic workflows right now.",
+  text: "Ship an LLM-based AI agent to production. Progress: learning AI agents and Agentic AI right now.",
 };
