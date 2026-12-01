@@ -24,8 +24,8 @@ export const profile = {
 };
 
 export const heroStats = [
-  { value: 176, label: "PRs merged", sub: "largest contributor · 9 months" },
-  { value: 387, label: "Commits", sub: "LatticePro core team" },
+  { value: 222, label: "PRs merged", sub: "246 raised · largest contributor · 9 months" },
+  { value: 12, label: "Security issues fixed", sub: "own audit · all merged", suffix: "/12" },
   { value: 19, label: "Jira tickets closed", sub: "all assigned · ~1 week", suffix: "/19" },
   { value: 6, label: "RBAC user roles", sub: "access control shipped" },
 ];
@@ -155,11 +155,13 @@ export const quests = [
     place: "Vellore, Tamil Nadu (Remote)",
     blurb: "Core team of LatticePro, from the early days through the production launch.",
     bullets: [
-      "Largest contributor of merged PRs on the team: 176 PRs and 387 commits in 9 months.",
+      "Largest contributor on the team: 246 PRs raised, 222 merged in 9 months (about 80 features, 120+ bug fixes).",
       "Built the invitations, organizations, teams, scheduling and notifications backend — then the coach dashboard, coach assessments, subscription plans and parent dashboard.",
+      "Ran an internal security audit: confirmed 12 real issues, fixed and merged all 12.",
+      "Kept production running: fixed the migration job, moved email to Microsoft Graph, serialised deployments and cut wasted CI runs.",
       "Led the QA and certification fix cycles before launch; took features from ticket to confirmed working on the live site.",
     ],
-    loot: ["176 PRs", "387 commits", "19/19 tickets"],
+    loot: ["222 PRs merged", "12/12 security fixes", "19/19 tickets"],
   },
   {
     id: "cognitive",
@@ -261,7 +263,7 @@ export const achievements = [
     icon: "trophy",
     rarity: "LEGENDARY",
     title: "Top Contributor",
-    text: "Largest contributor of merged PRs on the LatticePro core team — 176 PRs in 9 months.",
+    text: "Largest contributor of merged PRs on the LatticePro core team — 222 merged PRs in 9 months.",
   },
   {
     icon: "gamepad",
