@@ -219,6 +219,15 @@ export const featuredProject = {
 
 export const sideProjects = [
   {
+    title: "Speech to Text",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "Real-time multilingual transcription: speak in Hindi, English or a mix and the transcript streams onto the screen as you talk. The browser streams 16 kHz mic audio over a WebSocket to a Node backend that proxies the Gemini Live API (so the key never reaches the client), with a PostgreSQL-backed history dashboard (create, search, edit, delete) and a keyless demo mode.",
+    tags: ["React", "Node.js", "WebSocket", "Gemini Live API", "PostgreSQL"],
+    github: "https://github.com/rubeshkumardev007/speech-to-text",
+    live: "https://speech-to-text-rubesh.onrender.com/",
+  },
+  {
     title: "N.V. Furniture Quotations",
     role: "Full-Stack Developer · Client project",
     description:
