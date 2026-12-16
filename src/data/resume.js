@@ -219,6 +219,32 @@ export const featuredProject = {
 
 export const sideProjects = [
   {
+    title: "Blueslate",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "AI voice-receptionist platform for multi-tenant businesses: inbound calls handled through a Vapi voice agent, call logs and leads stored in Supabase, with an authenticated dashboard, onboarding flow and Claude-powered responses. Deployed on Vercel.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Vapi", "Claude API"],
+    github: "https://github.com/rubeshneo/blueslate",
+    live: "https://blueslate.vercel.app",
+  },
+  {
+    title: "AI Note-Taking App",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "Note-taking app with login/registration, a dashboard and profile, and AI assistance through the Gemini API. Built on Next.js with a typed Drizzle ORM + libSQL data layer, Zod-validated APIs and a Radix UI component set.",
+    tags: ["Next.js", "TypeScript", "Gemini API", "Drizzle ORM", "Tailwind CSS"],
+    github: "https://github.com/rubesh007/AI-NoteTaking-App",
+  },
+  {
+    title: "Discord SSO Login",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "React login page with Discord OAuth2 single sign-on, backed by an Express server that handles the authorization-code exchange and fetches the user profile. Deployed on Vercel.",
+    tags: ["React", "Node.js", "Express", "OAuth2"],
+    github: "https://github.com/rubesh007/Authenticate-via-Discord-SSO-on-React-Login-Page",
+    live: "https://authenticate-via-discord-sso-on-rea.vercel.app",
+  },
+  {
     title: "Management System",
     role: "MERN Stack Developer",
     description:

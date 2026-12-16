@@ -65,15 +65,19 @@ import { featuredProject as fp, sideProjects } from '../data/resume';
         sideProjects.map((p, i) => (
           <article class="game-panel flex flex-col group reveal" style={`--d:${(i % 3) * 0.1}s`}>
             <div class="relative aspect-video overflow-hidden border-b-2 border-border bg-muted">
-              <img
-                src={p.image}
-                alt={`${p.title} screenshot`}
-                loading="lazy"
-                decoding="async"
-                width="640"
-                height="360"
-                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-              />
+              {p.image ? (
+                <img
+                  src={p.image}
+                  alt={`${p.title} screenshot`}
+                  loading="lazy"
+                  decoding="async"
+                  width="640"
+                  height="360"
+                  class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                />
+              ) : (
+                <div class="w-full h-full flex items-center justify-center font-pixel text-sm text-primary/70 text-glow-pink px-4 text-center leading-relaxed">{p.title}</div>
+              )}
               <div class="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
             </div>
             <div class="p-5 flex flex-col flex-1 gap-3">
@@ -87,11 +91,18 @@ import { featuredProject as fp, sideProjects } from '../data/resume';
                   <span class="font-mono text-[11px] px-2 py-0.5 border border-primary/40 text-primary bg-primary/10">{t}</span>
                 ))}
               </div>
-              {p.github && (
-                <a href={p.github} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-ghost !text-[9px] !py-2.5 w-fit mt-1">
-                  <Icon name="simple-icons:github" class="w-3.5 h-3.5" /> View Code
-                </a>
-              )}
+              <div class="flex flex-wrap gap-2 mt-1">
+                {p.github && (
+                  <a href={p.github} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-ghost !text-[9px] !py-2.5 w-fit">
+                    <Icon name="simple-icons:github" class="w-3.5 h-3.5" /> View Code
+                  </a>
+                )}
+                {p.live && (
+                  <a href={p.live} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-ghost !text-[9px] !py-2.5 w-fit">
+                    <Icon name="lucide:external-link" class="w-3.5 h-3.5" /> Live
+                  </a>
+                )}
+              </div>
             </div>
           </article>
         ))
