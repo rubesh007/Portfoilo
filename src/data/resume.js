@@ -277,6 +277,7 @@ export const sideProjects = [
     tags: ["React", "Node.js", "Express", "MongoDB", "JWT"],
     image: "/images/management_system.png",
     github: "https://github.com/rubesh007/ManageMent-System",
+    live: "https://manage-ment-system.vercel.app/",
   },
   {
     title: "Cricket Bat Selector",
