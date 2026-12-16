@@ -258,7 +258,7 @@ export const sideProjects = [
       "Note-taking app with login/registration, a dashboard and profile, and AI assistance through the Gemini API. Built on Next.js with a typed Drizzle ORM + libSQL data layer, Zod-validated APIs and a Radix UI component set.",
     tags: ["Next.js", "TypeScript", "Gemini API", "Drizzle ORM", "Tailwind CSS"],
     github: "https://github.com/rubesh007/AI-NoteTaking-App",
-    live: "https://ai-note-taking-app-ecru.vercel.app",
+    live: "https://smartnotes-rubesh.vercel.app",
   },
   {
     title: "Discord SSO Login",
