@@ -219,6 +219,57 @@ export const featuredProject = {
 
 export const sideProjects = [
   {
+    title: "N.V. Furniture Quotations",
+    role: "Full-Stack Developer · Client project",
+    description:
+      "Quotation manager for a chair sales and repair business: create, edit and duplicate quotations with GST on/off, auto-numbering, and A4 PDF export with preview, print and WhatsApp share. Runs fully in the browser with localStorage, JSON backup/restore and a responsive layout, covered by unit tests for the calculation engine.",
+    tags: ["React", "Vite", "Tailwind CSS", "jsPDF", "Vercel"],
+    live: "https://nvfurniture.vercel.app/",
+  },
+  {
+    title: "NovaMart Voice Agent",
+    role: "Voice AI Developer · ElevenLabs certification project",
+    description:
+      "Customer-support voice agent embedded as a web widget on a demo storefront. Server tools look up orders, verify the caller's identity (account number + postcode) and only then update a shipping address; multi-language support and a reviewed, approved agent config. Built for the ElevenAgents Partner Deployment Engineer certification.",
+    tags: ["ElevenLabs ElevenAgents", "Node.js", "Serverless APIs", "JavaScript"],
+    live: "https://novamart-widget-beta.vercel.app/",
+  },
+  {
+    title: "KVB Software Solutions",
+    role: "Front-End Developer · Company website",
+    description:
+      "Marketing website rebuilt from a single static page into Next.js (App Router) and Tailwind CSS v4: Framer Motion scroll reveals, tilt and magnetic-button micro-interactions, light/dark theme, SEO metadata with JSON-LD business schema, and a section-per-component structure.",
+    tags: ["Next.js", "Tailwind CSS", "Framer Motion", "SEO"],
+    live: "https://kvb-software-solutions.vercel.app/",
+  },
+  {
+    title: "Blueslate",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "AI voice-receptionist platform for multi-tenant businesses: inbound calls handled through a Vapi voice agent, call logs and leads stored in Supabase, with an authenticated dashboard, onboarding flow and Claude-powered responses. Deployed on Vercel.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Vapi", "Claude API"],
+    github: "https://github.com/rubeshneo/blueslate",
+    live: "https://blueslate.vercel.app",
+  },
+  {
+    title: "AI Note-Taking App",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "Note-taking app with login/registration, a dashboard and profile, and AI assistance through the Gemini API. Built on Next.js with a typed Drizzle ORM + libSQL data layer, Zod-validated APIs and a Radix UI component set.",
+    tags: ["Next.js", "TypeScript", "Gemini API", "Drizzle ORM", "Tailwind CSS"],
+    github: "https://github.com/rubesh007/AI-NoteTaking-App",
+    live: "https://smartnotes-rubesh.vercel.app",
+  },
+  {
+    title: "Discord SSO Login",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "React login page with Discord OAuth2 single sign-on, backed by an Express server that handles the authorization-code exchange and fetches the user profile. Deployed on Vercel.",
+    tags: ["React", "Node.js", "Express", "OAuth2"],
+    github: "https://github.com/rubesh007/Authenticate-via-Discord-SSO-on-React-Login-Page",
+    live: "https://authenticate-via-discord-sso-on-rea.vercel.app",
+  },
+  {
     title: "Management System",
     role: "MERN Stack Developer",
     description:
@@ -226,14 +277,7 @@ export const sideProjects = [
     tags: ["React", "Node.js", "Express", "MongoDB", "JWT"],
     image: "/images/management_system.png",
     github: "https://github.com/rubesh007/ManageMent-System",
-  },
-  {
-    title: "Servo Desk",
-    role: "Front-End Developer · Vizionsys",
-    description:
-      "Service-management solution built with React, Tailwind CSS and Bootstrap: modular components with Hooks, RESTful API integration, role-based authentication, a custom dark/light mode toggle and accessibility-minded performance work.",
-    tags: ["React", "Tailwind CSS", "Bootstrap", "REST APIs"],
-    image: "/images/servodesk_ui.png",
+    live: "https://manage-ment-system.vercel.app/",
   },
   {
     title: "Cricket Bat Selector",
@@ -243,6 +287,25 @@ export const sideProjects = [
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Context API"],
     image: "/images/cricket_bat_app.png",
     github: "https://github.com/rubesh007/BatSelector",
+  },
+];
+
+// Corporate projects: no public GitHub repo, so no code link.
+export const officeProjects = [
+  {
+    title: "Servo Desk",
+    role: "Front-End Developer · Vizionsys",
+    description:
+      "Service-management solution built with React, Tailwind CSS and Bootstrap: modular components with Hooks, RESTful API integration, role-based authentication, a custom dark/light mode toggle and accessibility-minded performance work.",
+    tags: ["React", "Tailwind CSS", "Bootstrap", "REST APIs"],
+    image: "/images/servodesk_ui.png",
+  },
+  {
+    title: "Cybot Dashboard",
+    role: "Full Stack Developer · Cognitive Mobile Technology",
+    description:
+      "Responsive production UI screens for the Cybot product in Angular, TypeScript, SCSS and Angular Material. Migrated the entire dashboard from Angular 16 to Angular 19 with no breaking changes, fixed mobile responsiveness across all breakpoints and improved rendering performance by optimizing change detection.",
+    tags: ["Angular 16–19", "TypeScript", "SCSS", "Angular Material"],
   },
 ];
 
