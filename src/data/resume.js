@@ -219,6 +219,15 @@ export const featuredProject = {
 
 export const sideProjects = [
   {
+    title: "Speech to Text",
+    role: "Full-Stack Developer · Personal project",
+    description:
+      "Real-time multilingual transcription: speak in Hindi, English or a mix and the transcript streams onto the screen as you talk. The browser streams 16 kHz mic audio over a WebSocket to a Node backend that proxies the Gemini Live API (so the key never reaches the client), with a PostgreSQL-backed history dashboard (create, search, edit, delete) and a keyless demo mode.",
+    tags: ["React", "Node.js", "WebSocket", "Gemini Live API", "PostgreSQL"],
+    github: "https://github.com/rubeshkumardev007/speech-to-text",
+    live: "https://speech-to-text-rubesh.onrender.com/",
+  },
+  {
     title: "N.V. Furniture Quotations",
     role: "Full-Stack Developer · Client project",
     description:
@@ -246,8 +255,8 @@ export const sideProjects = [
     title: "Blueslate",
     role: "Full-Stack Developer · Personal project",
     description:
-      "AI voice-receptionist platform for multi-tenant businesses: inbound calls handled through a Vapi voice agent, call logs and leads stored in Supabase, with an authenticated dashboard, onboarding flow and Claude-powered responses. Deployed on Vercel.",
-    tags: ["Next.js", "TypeScript", "Supabase", "Vapi", "Claude API"],
+      "AI receptionist platform for businesses, piloted with a youth esports franchise (XP League Frisco). \"Sage\" answers questions about pricing, programs and schedules by phone, browser mic or text chat, and saves captured leads and call logs to a dashboard. Built on a Vapi voice agent, Claude-powered responses and Supabase, with a live voice demo on the landing page. Deployed on Vercel.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Vapi", "Claude API", "Voice AI"],
     github: "https://github.com/rubeshneo/blueslate",
     live: "https://blueslate.vercel.app",
   },
