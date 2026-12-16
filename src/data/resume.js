@@ -246,8 +246,8 @@ export const sideProjects = [
     title: "Blueslate",
     role: "Full-Stack Developer · Personal project",
     description:
-      "AI voice-receptionist platform for multi-tenant businesses: inbound calls handled through a Vapi voice agent, call logs and leads stored in Supabase, with an authenticated dashboard, onboarding flow and Claude-powered responses. Deployed on Vercel.",
-    tags: ["Next.js", "TypeScript", "Supabase", "Vapi", "Claude API"],
+      "AI receptionist platform for businesses, piloted with a youth esports franchise (XP League Frisco). \"Sage\" answers questions about pricing, programs and schedules by phone, browser mic or text chat, and saves captured leads and call logs to a dashboard. Built on a Vapi voice agent, Claude-powered responses and Supabase, with a live voice demo on the landing page. Deployed on Vercel.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Vapi", "Claude API", "Voice AI"],
     github: "https://github.com/rubeshneo/blueslate",
     live: "https://blueslate.vercel.app",
   },
