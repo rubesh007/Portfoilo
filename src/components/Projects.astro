@@ -56,7 +56,8 @@ import { featuredProject as fp, sideProjects, officeProjects } from '../data/res
     <!-- SIDE QUESTS + OFFICE WORK -->
     {
       [
-        { label: "Side Quests", icon: "lucide:gamepad-2", list: sideProjects },
+        { label: "Deployed Projects", icon: "lucide:rocket", list: sideProjects.filter((p) => p.live) },
+        { label: "GitHub Projects", icon: "lucide:github", list: sideProjects.filter((p) => !p.live) },
         { label: "Office Work", icon: "lucide:briefcase", list: officeProjects },
       ].map((g) => (
         <Fragment>
