@@ -1,7 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
 import SectionTitle from './SectionTitle.astro';
-import { featuredProject as fp, sideProjects } from '../data/resume';
+import { featuredProject as fp, sideProjects, officeProjects } from '../data/resume';
 ---
 
 <section id="projects" class="py-20 md:py-28 relative">
@@ -10,7 +10,7 @@ import { featuredProject as fp, sideProjects } from '../data/resume';
       stage="04"
       title="Boss Fights &"
       accent="Side Quests"
-      subtitle="The flagship I ship at work, plus the projects I built along the way."
+      subtitle="The flagship I ship at work, the projects I built along the way, and my corporate office work."
     />
 
     <!-- BOSS — LatticePro -->
@@ -53,60 +53,69 @@ import { featuredProject as fp, sideProjects } from '../data/resume';
       </div>
     </article>
 
-    <!-- SIDE QUESTS -->
-    <div class="flex items-center gap-3 mb-6 reveal">
-      <Icon name="lucide:gamepad-2" class="w-[18px] h-[18px] text-primary" />
-      <h3 class="font-pixel text-xs sm:text-sm uppercase">Side Quests</h3>
-      <div class="flex-1 h-[2px] bg-border"></div>
-    </div>
+    <!-- SIDE QUESTS + OFFICE WORK -->
+    {
+      [
+        { label: "Side Quests", icon: "lucide:gamepad-2", list: sideProjects },
+        { label: "Office Work", icon: "lucide:briefcase", list: officeProjects },
+      ].map((g) => (
+        <Fragment>
+      <div class="flex items-center gap-3 mb-6 reveal">
+        <Icon name={g.icon} class="w-[18px] h-[18px] text-primary" />
+        <h3 class="font-pixel text-xs sm:text-sm uppercase">{g.label}</h3>
+        <div class="flex-1 h-[2px] bg-border"></div>
+      </div>
 
-    <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
-      {
-        sideProjects.map((p, i) => (
-          <article class="game-panel flex flex-col group reveal" style={`--d:${(i % 3) * 0.1}s`}>
-            <div class="relative aspect-video overflow-hidden border-b-2 border-border bg-muted">
-              {p.image ? (
-                <img
-                  src={p.image}
-                  alt={`${p.title} screenshot`}
-                  loading="lazy"
-                  decoding="async"
-                  width="640"
-                  height="360"
-                  class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                />
-              ) : (
-                <div class="w-full h-full flex items-center justify-center font-pixel text-sm text-primary/70 text-glow-pink px-4 text-center leading-relaxed">{p.title}</div>
-              )}
-              <div class="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
-            </div>
-            <div class="p-5 flex flex-col flex-1 gap-3">
-              <div>
-                <h4 class="font-bold text-lg group-hover:text-primary transition-colors">{p.title}</h4>
-                <div class="font-mono text-[11px] text-secondary mt-1">{p.role}</div>
-              </div>
-              <p class="text-sm text-muted-foreground leading-relaxed flex-1">{p.description}</p>
-              <div class="flex flex-wrap gap-1.5">
-                {p.tags.map((t) => (
-                  <span class="font-mono text-[11px] px-2 py-0.5 border border-primary/40 text-primary bg-primary/10">{t}</span>
-                ))}
-              </div>
-              <div class="flex flex-wrap gap-2 mt-1">
-                {p.github && (
-                  <a href={p.github} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-ghost !text-[9px] !py-2.5 w-fit">
-                    <Icon name="simple-icons:github" class="w-3.5 h-3.5" /> View Code
-                  </a>
+      <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-6 mb-12 last:mb-0">
+        {
+          g.list.map((p, i) => (
+            <article class="game-panel flex flex-col group reveal" style={`--d:${(i % 3) * 0.1}s`}>
+              <div class="relative aspect-video overflow-hidden border-b-2 border-border bg-muted">
+                {p.image ? (
+                  <img
+                    src={p.image}
+                    alt={`${p.title} screenshot`}
+                    loading="lazy"
+                    decoding="async"
+                    width="640"
+                    height="360"
+                    class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  />
+                ) : (
+                  <div class="w-full h-full flex items-center justify-center font-pixel text-sm text-primary/70 text-glow-pink px-4 text-center leading-relaxed">{p.title}</div>
                 )}
-                {p.live && (
-                  <a href={p.live} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-ghost !text-[9px] !py-2.5 w-fit">
-                    <Icon name="lucide:external-link" class="w-3.5 h-3.5" /> Live
-                  </a>
-                )}
+                <div class="absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
               </div>
-            </div>
-          </article>
-        ))
-      }
-    </div>
+              <div class="p-5 flex flex-col flex-1 gap-3">
+                <div>
+                  <h4 class="font-bold text-lg group-hover:text-primary transition-colors">{p.title}</h4>
+                  <div class="font-mono text-[11px] text-secondary mt-1">{p.role}</div>
+                </div>
+                <p class="text-sm text-muted-foreground leading-relaxed flex-1">{p.description}</p>
+                <div class="flex flex-wrap gap-1.5">
+                  {p.tags.map((t) => (
+                    <span class="font-mono text-[11px] px-2 py-0.5 border border-primary/40 text-primary bg-primary/10">{t}</span>
+                  ))}
+                </div>
+                <div class="flex flex-wrap gap-2 mt-1">
+                  {p.github && (
+                    <a href={p.github} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-ghost !text-[9px] !py-2.5 w-fit">
+                      <Icon name="simple-icons:github" class="w-3.5 h-3.5" /> View Code
+                    </a>
+                  )}
+                  {p.live && (
+                    <a href={p.live} target="_blank" rel="noreferrer" class="pixel-btn pixel-btn-ghost !text-[9px] !py-2.5 w-fit">
+                      <Icon name="lucide:external-link" class="w-3.5 h-3.5" /> Live
+                    </a>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+        </Fragment>
+      ))
+    }
   </div>
 </section>

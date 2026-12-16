@@ -219,6 +219,30 @@ export const featuredProject = {
 
 export const sideProjects = [
   {
+    title: "N.V. Furniture Quotations",
+    role: "Full-Stack Developer · Client project",
+    description:
+      "Quotation manager for a chair sales and repair business: create, edit and duplicate quotations with GST on/off, auto-numbering, and A4 PDF export with preview, print and WhatsApp share. Runs fully in the browser with localStorage, JSON backup/restore and a responsive layout, covered by unit tests for the calculation engine.",
+    tags: ["React", "Vite", "Tailwind CSS", "jsPDF", "Vercel"],
+    live: "https://nvfurniture.vercel.app/",
+  },
+  {
+    title: "NovaMart Voice Agent",
+    role: "Voice AI Developer · ElevenLabs certification project",
+    description:
+      "Customer-support voice agent embedded as a web widget on a demo storefront. Server tools look up orders, verify the caller's identity (account number + postcode) and only then update a shipping address; multi-language support and a reviewed, approved agent config. Built for the ElevenAgents Partner Deployment Engineer certification.",
+    tags: ["ElevenLabs ElevenAgents", "Node.js", "Serverless APIs", "JavaScript"],
+    live: "https://novamart-widget-beta.vercel.app/",
+  },
+  {
+    title: "KVB Software Solutions",
+    role: "Front-End Developer · Company website",
+    description:
+      "Marketing website rebuilt from a single static page into Next.js (App Router) and Tailwind CSS v4: Framer Motion scroll reveals, tilt and magnetic-button micro-interactions, light/dark theme, SEO metadata with JSON-LD business schema, and a section-per-component structure.",
+    tags: ["Next.js", "Tailwind CSS", "Framer Motion", "SEO"],
+    live: "https://kvb-software-solutions.vercel.app/",
+  },
+  {
     title: "Blueslate",
     role: "Full-Stack Developer · Personal project",
     description:
@@ -254,6 +278,19 @@ export const sideProjects = [
     github: "https://github.com/rubesh007/ManageMent-System",
   },
   {
+    title: "Cricket Bat Selector",
+    role: "Next.js Developer · Personal project",
+    description:
+      "Bat selection app with secure authentication, an interactive comparison tool and recommendation logic to guide buying choices. React Context for state management and a polished, responsive UI.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Context API"],
+    image: "/images/cricket_bat_app.png",
+    github: "https://github.com/rubesh007/BatSelector",
+  },
+];
+
+// Corporate projects: no public GitHub repo, so no code link.
+export const officeProjects = [
+  {
     title: "Servo Desk",
     role: "Front-End Developer · Vizionsys",
     description:
@@ -262,13 +299,11 @@ export const sideProjects = [
     image: "/images/servodesk_ui.png",
   },
   {
-    title: "Cricket Bat Selector",
-    role: "Next.js Developer · Personal project",
+    title: "Cybot Dashboard",
+    role: "Full Stack Developer · Cognitive Mobile Technology",
     description:
-      "Bat selection app with secure authentication, an interactive comparison tool and recommendation logic to guide buying choices. React Context for state management and a polished, responsive UI.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Context API"],
-    image: "/images/cricket_bat_app.png",
-    github: "https://github.com/rubesh007/BatSelector",
+      "Responsive production UI screens for the Cybot product in Angular, TypeScript, SCSS and Angular Material. Migrated the entire dashboard from Angular 16 to Angular 19 with no breaking changes, fixed mobile responsiveness across all breakpoints and improved rendering performance by optimizing change detection.",
+    tags: ["Angular 16–19", "TypeScript", "SCSS", "Angular Material"],
   },
 ];
 
