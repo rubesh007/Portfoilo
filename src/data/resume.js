@@ -280,10 +280,10 @@ export const sideProjects = [
   },
   {
     title: "Management System",
-    role: "MERN Stack Developer",
+    role: "React Developer · Personal project",
     description:
-      "Responsive ticket-management system with secure role-based access for ticket tracking and status updates, reusable UI elements for design consistency, and a Node.js / Express / MongoDB backend with JWT authentication. Deployed on Vercel.",
-    tags: ["React", "Node.js", "Express", "MongoDB", "JWT"],
+      "Training-institute management app with separate Admin, Trainer and Student dashboards: batches, courses, trainers, students, enrollments, attendance, mock interviews, internships, projects and tests. Role-based login and routing, reusable UI components and a responsive layout; data is stored in the browser. Demo login: admin@gmail.com / admin. Deployed on Vercel.",
+    tags: ["React", "Vite", "Tailwind CSS", "React Router", "Role-based access"],
     image: "/images/management_system.png",
     github: "https://github.com/rubesh007/ManageMent-System",
     live: "https://manage-ment-system.vercel.app/",
